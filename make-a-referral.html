@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a referral</title>
+<meta name="description" content="Esto Care: supported living and nursing care for adults with mental health needs, autism and learning disabilities in the South of England, Sheffield, Barnsley and Leeds.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<style>
+body{margin:0;background:#F6F3EE}
+a{color:#00655F}a:hover{color:#003F3B}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #FFDD00;outline-offset:0;box-shadow:0 0 0 6px #0B0C0C}
+.f{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:19px;padding:10px 12px;border:2px solid #14213D;border-radius:0;background:#FFFFFF;color:#14213D;min-height:48px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#FFDD00;color:#0B0C0C;padding:12px 16px;z-index:9}
+</style>
+<style>[data-picture-slot]{font-family:inherit} img{max-width:100%}</style>
+</head>
+<body>
+<div style="font-family:'Atkinson Hyperlegible',Arial,sans-serif;color:#14213D;font-size:19px;line-height:1.55;background:#F6F3EE">
+<a class="skip" href="#main">Skip to main content</a>
+<div style="background:#14213D;color:#FFFFFF;font-size:16px"><div style="max-width:1200px;margin:0 auto;padding:10px 24px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between"><span>Supported living and nursing care across England</span><span style="display:flex;flex-wrap:wrap;gap:8px 24px"><a href="tel:01753424464" style="color:#FFFFFF;font-weight:700">Call 01753 424464</a><a href="mailto:carecontracts@estocare.co.uk" style="color:#FFFFFF">Referrals: carecontracts@estocare.co.uk</a></span></div></div>
+<header style="background:#FFFFFF;border-bottom:1px solid #D9D4CB">
+<div style="max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;justify-content:space-between">
+<a href="index.html" aria-label="Esto Care home" style="font-size:24px;font-weight:700;color:#14213D;text-decoration:none">Esto Care</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:4px 22px;font-size:18px">
+<a href="find-a-home.html" style="color:#14213D;padding:10px 0">Find a home</a>
+<a href="make-a-referral.html" aria-current="page" style="color:#14213D;padding:10px 0;font-weight:700;border-bottom:4px solid #00655F">Make a referral</a>
+<a href="about.html" style="color:#14213D;padding:10px 0">About us</a>
+<a href="careers.html" style="color:#14213D;padding:10px 0">Careers</a>
+<a href="quality-and-safety.html" style="color:#14213D;padding:10px 0">Quality and safety</a>
+<a href="contact.html" style="color:#14213D;padding:10px 0">Contact</a>
+</nav>
+</div>
+</header>
+
+<main id="main" style="max-width:1200px;margin:0 auto;padding:40px 24px 80px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:999 1 600px;min-width:0;max-width:720px">
+<nav aria-label="Breadcrumb" style="font-size:16px;margin-bottom:16px"><a href="index.html">Home</a> › Make a referral</nav>
+<h1 style="margin:0 0 16px;font-size:48px;line-height:1.1">Make a referral</h1>
+<p style="margin:0 0 32px;font-size:21px">Tell us a little about the person. Our care contracts team will call you back to talk it through. It takes about 5 minutes.</p>
+
+<div id="done" hidden>
+<div role="status" style="background:#00655F;color:#FFFFFF;padding:32px;text-align:center;margin-bottom:24px">
+<h2 style="margin:0 0 8px;font-size:32px">Referral received</h2>
+<p style="margin:0 0 8px;font-size:22px">Reference: EC-[NUMBER]</p>
+<p style="margin:0">Preview only: nothing has been sent.</p>
+</div>
+<h2 style="margin:0 0 8px;font-size:26px">What happens next</h2>
+<p style="margin:0 0 24px">We will call you within [CONFIRM] working days. If it is urgent, call 01753 424464.</p>
+<button type="button" id="again" style="font:inherit;font-weight:700;background:none;border:0;color:#00655F;text-decoration:underline;padding:0;min-height:44px;cursor:pointer">Make another referral</button>
+</div>
+
+<form id="form" onsubmit="return false">
+<div style="background:#FFF7D6;border-left:6px solid #14213D;padding:16px 20px;margin-bottom:32px;font-size:17px"><strong>Please do not include full medical records here.</strong> Use initials for the person. We will ask for detailed information securely once we have spoken.</div>
+
+<fieldset style="border:0;padding:0;margin:0 0 40px">
+<legend style="font-size:28px;font-weight:700;margin-bottom:16px">1. About you</legend>
+<div style="display:flex;flex-direction:column;gap:20px">
+<div><label for="n" style="display:block;font-weight:700;margin-bottom:6px">Full name</label><input id="n" class="f" autocomplete="name"></div>
+<div><label for="o" style="display:block;font-weight:700;margin-bottom:6px">Organisation</label><span id="oh" style="display:block;color:#3D4A5C;font-size:17px;margin-bottom:6px">For example, the council, NHS trust or family member</span><input id="o" class="f" aria-describedby="oh" autocomplete="organization"></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 260px"><label for="e" style="display:block;font-weight:700;margin-bottom:6px">Email address</label><input id="e" type="email" class="f" autocomplete="email" spellcheck="false"></div>
+<div style="flex:1 1 200px"><label for="p" style="display:block;font-weight:700;margin-bottom:6px">Phone number</label><input id="p" type="tel" class="f" autocomplete="tel"></div>
+</div>
+</div>
+</fieldset>
+
+<fieldset style="border:0;padding:0;margin:0 0 40px">
+<legend style="font-size:28px;font-weight:700;margin-bottom:16px">2. About the person</legend>
+<div style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:0 1 180px"><label for="i" style="display:block;font-weight:700;margin-bottom:6px">Initials</label><input id="i" class="f"></div>
+<div style="flex:1 1 240px"><label for="a" style="display:block;font-weight:700;margin-bottom:6px">Age</label><select id="a" class="f"><option>Choose</option><option>18 to 25</option><option>26 to 49</option><option>50 to 64</option><option>65 or over</option></select></div>
+</div>
+<fieldset style="border:0;padding:0;margin:0">
+<legend style="font-weight:700;margin-bottom:10px">Support needed (select all that apply)</legend>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px">
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Mental health</label>
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Autism</label>
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Learning disability</label>
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Nursing care</label>
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Physical disability</label>
+<label style="display:flex;gap:12px;align-items:center;min-height:44px"><input type="checkbox" style="width:28px;height:28px;margin:0"> Not sure yet</label>
+</div>
+</fieldset>
+<div><label for="r" style="display:block;font-weight:700;margin-bottom:6px">Preferred area</label><select id="r" class="f"><option>No preference</option><option>Surrey</option><option>Slough and Berkshire</option><option>West London</option><option>Portsmouth</option><option>Sheffield and Barnsley</option><option>Leeds</option></select></div>
+<div><label for="u" style="display:block;font-weight:700;margin-bottom:6px">When is a place needed?</label><select id="u" class="f"><option>Choose</option><option>Urgently, within 2 weeks</option><option>Within 3 months</option><option>Just exploring</option></select></div>
+<div><label for="m" style="display:block;font-weight:700;margin-bottom:6px">Anything else we should know? (optional)</label><span id="mh" style="display:block;color:#3D4A5C;font-size:17px;margin-bottom:6px">A short summary is enough</span><textarea id="m" class="f" rows="4" aria-describedby="mh"></textarea></div>
+</div>
+</fieldset>
+
+<fieldset style="border:0;padding:0;margin:0 0 32px">
+<legend style="font-size:28px;font-weight:700;margin-bottom:16px">3. Check and send</legend>
+<label style="display:flex;gap:12px;align-items:flex-start;margin-bottom:16px"><input type="checkbox" style="width:28px;height:28px;margin:2px 0 0;flex:0 0 auto"> <span>The person knows about this referral and agrees to it, or I have another lawful reason to share it.</span></label>
+<p style="margin:0;font-size:17px;color:#3D4A5C">We use this information only to assess the referral. Read our <a href="#">privacy notice</a>.</p>
+</fieldset>
+<button type="button" id="send" style="font:inherit;font-weight:700;font-size:20px;background:#00655F;color:#FFFFFF;border:0;border-radius:6px;box-shadow:0 3px 0 #003F3B;padding:14px 28px;min-height:52px;cursor:pointer">Send referral</button>
+</form>
+</div>
+
+<aside aria-label="Other ways to refer" style="flex:1 1 300px;background:#FFFFFF;border:1px solid #D9D4CB;border-radius:12px;padding:28px">
+<h2 style="margin:0 0 12px;font-size:22px">Prefer to talk?</h2>
+<p style="margin:0 0 6px">Call <a href="tel:01753424464" style="font-weight:700">01753 424464</a></p>
+<p style="margin:0 0 24px">Email <a href="mailto:carecontracts@estocare.co.uk">carecontracts@estocare.co.uk</a></p>
+<h2 style="margin:0 0 12px;font-size:22px">How it works</h2>
+<ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;font-size:17px">
+<li>We call you to understand the person's needs.</li>
+<li>We carry out a suitability assessment.</li>
+<li>We agree funding with the commissioning council.</li>
+<li>The person visits and meets the team.</li>
+<li>We plan the move together.</li>
+</ol>
+</aside>
+</main>
+<footer style="background:#14213D;color:#FFFFFF;font-size:16px">
+<div style="max-width:1200px;margin:0 auto;padding:56px 24px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
+<div><h2 style="margin:0 0 12px;font-size:18px">Contact us</h2><p style="margin:0">General enquiries<br><a href="tel:01753424464" style="color:#FFFFFF">01753 424464</a><br><a href="mailto:admin@estocare.co.uk" style="color:#FFFFFF">admin@estocare.co.uk</a></p></div>
+<div><h2 style="margin:0 0 12px;font-size:18px">Teams</h2><p style="margin:0">Referrals<br><a href="mailto:carecontracts@estocare.co.uk" style="color:#FFFFFF">carecontracts@estocare.co.uk</a><br>Recruitment<br><a href="mailto:hr@estocare.co.uk" style="color:#FFFFFF">hr@estocare.co.uk</a></p></div>
+<div><h2 style="margin:0 0 12px;font-size:18px">Your rights</h2><p style="margin:0;display:flex;flex-direction:column;gap:6px"><a href="quality-and-safety.html" style="color:#FFFFFF">Complaints</a><a href="quality-and-safety.html" style="color:#FFFFFF">Safeguarding</a><a href="quality-and-safety.html" style="color:#FFFFFF">Privacy notice</a><a href="quality-and-safety.html" style="color:#FFFFFF">Accessibility statement</a></p></div>
+<div><h2 style="margin:0 0 12px;font-size:18px">Head office</h2><p style="margin:0">Stoke Grange, Fir Tree Avenue<br>Stoke Poges, SL2 4NN</p></div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:24px;border-top:1px solid #3A4766;font-size:15px;color:#D5DAE5">[CONFIRM legal company name] · Registered in England and Wales · Company number [CONFIRM] · Registered office [CONFIRM] · © 2026 Esto Care</div>
+</footer>
+</div>
+<script>
+document.getElementById('send').addEventListener('click',function(){document.getElementById('form').hidden=true;var d=document.getElementById('done');d.hidden=false;d.querySelector('[role=status]').setAttribute('tabindex','-1');d.querySelector('[role=status]').focus();});
+document.getElementById('again').addEventListener('click',function(){document.getElementById('done').hidden=true;document.getElementById('form').hidden=false;});
+</script>
+</body>
+</html>
