@@ -92,9 +92,9 @@ main a[style*="border-radius:6px"]{display:flex!important;justify-content:center
 
 <div id="done" hidden>
 <div role="status" style="background:#00655F;color:#FFFFFF;padding:32px;text-align:center;margin-bottom:24px">
-<h2 style="margin:0 0 8px;font-size:32px">Referral received</h2>
-<p style="margin:0 0 8px;font-size:22px">Reference: EC-[NUMBER]</p>
-<p style="margin:0">Preview only: nothing has been sent.</p>
+<h2 style="margin:0 0 8px;font-size:32px">Your email is ready</h2>
+<p style="margin:0 0 8px;font-size:22px">Your email app has opened with the referral filled in.</p>
+<p style="margin:0">Please press Send in your email app. If nothing opened, email carecontracts@estocare.co.uk or call 01753 424464.</p>
 </div>
 <h2 style="margin:0 0 8px;font-size:26px">What happens next</h2>
 <p style="margin:0 0 24px">We will call you within 3 working days. If it is urgent, call 01753 424464.</p>
@@ -174,7 +174,19 @@ main a[style*="border-radius:6px"]{display:flex!important;justify-content:center
 </footer>
 </div>
 <script>
-document.getElementById('send').addEventListener('click',function(){document.getElementById('form').hidden=true;var d=document.getElementById('done');d.hidden=false;d.querySelector('[role=status]').setAttribute('tabindex','-1');d.querySelector('[role=status]').focus();});
+document.getElementById('send').addEventListener('click',function(){
+var f=document.getElementById('form'),L=[],els=f.querySelectorAll('input.f,select.f,textarea.f');
+els.forEach(function(e){var lb=f.querySelector('label[for="'+e.id+'"]');var v=(e.value||'').trim();if(lb&&v&&v!=='Choose')L.push(lb.textContent.trim()+': '+v);});
+var sup=[];f.querySelectorAll('fieldset fieldset input[type=checkbox]').forEach(function(c){if(c.checked)sup.push(c.parentNode.textContent.trim());});
+if(sup.length)L.push('Support needed: '+sup.join(', '));
+var cons=f.querySelectorAll('fieldset:last-of-type input[type=checkbox]')[0];
+L.push('Person knows about and agrees to this referral, or other lawful reason: '+(cons&&cons.checked?'Yes':'Not ticked'));
+var body='Referral from the Esto Care website
+
+'+L.join('
+');
+window.location.href='mailto:carecontracts@estocare.co.uk?subject='+encodeURIComponent('New referral from the website')+'&body='+encodeURIComponent(body);
+f.hidden=true;var d=document.getElementById('done');d.hidden=false;d.querySelector('[role=status]').setAttribute('tabindex','-1');d.querySelector('[role=status]').focus();});
 document.getElementById('again').addEventListener('click',function(){document.getElementById('done').hidden=true;document.getElementById('form').hidden=false;});
 </script>
 </body>
