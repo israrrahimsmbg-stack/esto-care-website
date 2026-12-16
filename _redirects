@@ -1,0 +1,12 @@
+# Old estocare.co.uk addresses to new pages (Cloudflare Pages and Netlify read this file)
+/about /homes-south.html 301
+/supported-living-north /homes-north.html 301
+/supported-living-north/ /homes-north.html 301
+/nursing-homes /home-thorn-mount.html 301
+/nursing-homes/ /home-thorn-mount.html 301
+/about-us-main /about.html 301
+/about-us-main/ /about.html 301
+/dubai-services /about.html 301
+/dubai-services/ /about.html 301
+/make-a-referral /make-a-referral.html 301
+/new-developments /new-developments.html 301
